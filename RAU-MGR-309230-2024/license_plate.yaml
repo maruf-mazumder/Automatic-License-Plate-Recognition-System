@@ -1,0 +1,8 @@
+
+train: C:\Users\maruf\TorchTest\LicensePlateFolder\train\images
+
+val: C:\Users\maruf\TorchTest\LicensePlateFolder\valid\images
+test: C:\Users\maruf\TorchTest\LicensePlateFolder\test\images
+
+nc: 1  # Number of classes
+names: ['License_Plate']  # The single class you're training for
